@@ -8,8 +8,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/alist-org/gofakes3"
-	"github.com/alist-org/gofakes3/internal/goskipiter"
+	"github.com/machsix/gofakes3"
+	"github.com/machsix/gofakes3/internal/goskipiter"
 )
 
 var (

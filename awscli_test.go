@@ -14,7 +14,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/alist-org/gofakes3"
+	"github.com/machsix/gofakes3"
 )
 
 func TestCLILsBuckets(t *testing.T) {

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	xml "github.com/alist-org/gofakes3/xml"
+	xml "github.com/machsix/gofakes3/xml"
 )
 
 type Storage struct {
